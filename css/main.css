@@ -82,22 +82,27 @@ body {
 .logo {
   display: flex;
   align-items: center;
-  gap: var(--spacing-sm);
+  gap: 0.6rem;
+  text-decoration: none;
 }
 
 .logo-img {
-  height: 40px;
+  height: 34px;
   width: auto;
+  display: block;
+  filter: drop-shadow(0 0 12px rgba(0, 212, 255, 0.35));
 }
 
 .logo-text {
   font-family: var(--font-heading);
-  font-size: 1.5rem;
+  font-size: 1.3rem;
   font-weight: 900;
-  background: linear-gradient(45deg, var(--ksm-cyan), var(--ksm-purple));
+  letter-spacing: 0.5px;
+  background: linear-gradient(45deg, var(--ksm-white), var(--ksm-cyan));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
+  white-space: nowrap;
 }
 
 .nav-menu {
@@ -236,10 +241,10 @@ body {
 }
 
 .hero-logo {
-  width: 200px;
+  width: min(420px, 80vw);
   height: auto;
   margin-bottom: var(--spacing-md);
-  filter: drop-shadow(0 0 30px rgba(0, 212, 255, 0.5));
+  filter: drop-shadow(0 0 40px rgba(0, 212, 255, 0.35));
 }
 
 .hero-title {
@@ -247,6 +252,7 @@ body {
   font-size: clamp(2rem, 5vw, 3.5rem);
   font-weight: 900;
   margin-bottom: var(--spacing-sm);
+  letter-spacing: 1px;
   background: linear-gradient(45deg, var(--ksm-white), var(--ksm-cyan));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -667,4 +673,118 @@ body {
   padding-top: var(--spacing-md);
   border-top: 1px solid rgba(0, 212, 255, 0.1);
   color: var(--ksm-gray);
+}
+
+/* ============================================================================
+   Portfolio Section
+   ============================================================================ */
+.portfolio {
+  padding: var(--spacing-xl) 0;
+  background: var(--ksm-blue-dark);
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-lg);
+}
+
+.portfolio-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(0, 212, 255, 0.15);
+  border-radius: 18px;
+  padding: var(--spacing-md);
+  text-align: center;
+  transition: all var(--transition-normal);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 180px;
+}
+
+.portfolio-category {
+  color: var(--ksm-cyan);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  display: block;
+  font-weight: 600;
+}
+
+.portfolio-title {
+  font-family: var(--font-heading);
+  margin-top: 10px;
+  font-size: 1.25rem;
+  margin-bottom: 0;
+  color: var(--ksm-white);
+}
+
+.portfolio-content {
+  transition: transform 0.3s ease;
+}
+
+.portfolio-desc {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.97), rgba(157, 78, 221, 0.92));
+  color: var(--ksm-dark);
+  font-weight: 600;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  transform: translateY(101%);
+  transition: transform 0.3s ease-in-out;
+  opacity: 0;
+  box-sizing: border-box;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--ksm-cyan);
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 15px 35px rgba(0, 212, 255, 0.15);
+}
+
+.portfolio-card:hover .portfolio-desc {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.portfolio-card:hover .portfolio-content {
+  transform: translateY(-30px);
+}
+
+/* ============================================================================
+   Contact CTA
+   ============================================================================ */
+.contact-action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.whatsapp-btn {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.1rem;
+  padding: 1rem 2rem;
+}
+
+/* ============================================================================
+   Accessibility helpers
+   ============================================================================ */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--ksm-cyan);
+  outline-offset: 3px;
 }

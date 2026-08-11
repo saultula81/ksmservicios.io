@@ -65,7 +65,7 @@
 
     /* Hero */
     .hero-logo {
-        width: 150px;
+        width: min(280px, 75vw);
     }
 
     .hero-title {
@@ -130,7 +130,8 @@
         font-size: 2rem;
     }
 
-    .service-card {
+    .service-card,
+    .portfolio-card {
         padding: var(--spacing-sm);
     }
 
