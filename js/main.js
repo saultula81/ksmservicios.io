@@ -77,6 +77,15 @@ document.querySelectorAll('.scroll-reveal').forEach(el => {
     observer.observe(el);
 });
 
+// Auto-tag sections for scroll reveal (service & portfolio cards), staggered
+document.querySelectorAll('.services-grid, .portfolio-grid').forEach(grid => {
+    Array.from(grid.children).forEach((el, index) => {
+        el.classList.add('scroll-reveal');
+        el.style.setProperty('--stagger-index', index % 4);
+        observer.observe(el);
+    });
+});
+
 // Contact Form Handling
 const contactForm = document.getElementById('contactForm');
 
@@ -153,25 +162,10 @@ serviceCards.forEach(card => {
     }
 });
 
-// Typing Effect Enhancement
-const typingElement = document.querySelector('.typing-effect');
-if (typingElement) {
-    const text = typingElement.textContent;
-    typingElement.textContent = '';
-    let i = 0;
-
-    function typeWriter() {
-        if (i < text.length) {
-            typingElement.textContent += text.charAt(i);
-            i++;
-            setTimeout(typeWriter, 100);
-        } else {
-            typingElement.style.borderRight = 'none';
-        }
-    }
-
-    // Start typing after a delay
-    setTimeout(typeWriter, 1000);
+// Quote CTA (header button) scrolls to contact
+const quoteBtn = document.getElementById('quoteBtn');
+if (quoteBtn) {
+    quoteBtn.addEventListener('click', () => scrollToSection('contacto'));
 }
 
 // Lazy Loading for Images
