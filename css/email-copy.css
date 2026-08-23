@@ -1,0 +1,94 @@
+/* ============================================================================
+   KSM Servicios - Email Copy Block (BEM)
+   ============================================================================ */
+
+.email-copy {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+}
+
+.email-copy__text {
+    color: var(--ksm-gray-light);
+    font-size: 1rem;
+    transition: color var(--transition-fast);
+}
+
+.email-copy__button {
+    position: relative;
+    background: rgba(0, 212, 255, 0.1);
+    border: 1px solid var(--ksm-cyan);
+    border-radius: 6px;
+    cursor: pointer;
+    padding: 0.3rem 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all var(--transition-fast);
+}
+
+.email-copy__button:hover {
+    background: var(--ksm-cyan);
+}
+
+.email-copy__button:hover .email-copy__icon {
+    filter: brightness(0) saturate(100%) invert(8%) sepia(21%) saturate(2333%) hue-rotate(204deg) brightness(98%) contrast(105%); /* Convierte emoji a oscuro si es posible, o se usa svg idealmente, pero emoji funciona. */
+}
+
+.email-copy__icon {
+    font-size: 1rem;
+    line-height: 1;
+}
+
+.email-copy__tooltip {
+    position: absolute;
+    bottom: 125%;
+    left: 50%;
+    transform: translateX(-50%) translateY(5px);
+    background: var(--ksm-cyan);
+    color: var(--ksm-dark);
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: all var(--transition-fast);
+    pointer-events: none;
+}
+
+/* Flecha del tooltip */
+.email-copy__tooltip::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border-width: 4px;
+    border-style: solid;
+    border-color: var(--ksm-cyan) transparent transparent transparent;
+}
+
+.email-copy__button:hover .email-copy__tooltip {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
+}
+
+/* Estado copiado */
+.email-copy.is-copied .email-copy__button {
+    background: var(--ksm-cyan);
+}
+
+.email-copy.is-copied .email-copy__tooltip {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
+    background: var(--ksm-purple);
+    color: var(--ksm-white);
+}
+
+.email-copy.is-copied .email-copy__tooltip::after {
+    border-color: var(--ksm-purple) transparent transparent transparent;
+}
