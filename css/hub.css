@@ -329,3 +329,27 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* Vista previa de capturas en tarjetas Bento */
+.hub-card__preview {
+  margin: 0.95rem 0 1rem;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--hub-border);
+  aspect-ratio: 16 / 9;
+  background: #070a12;
+}
+
+.hub-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.hub-card:hover .hub-card__img {
+  transform: scale(1.03);
+}
