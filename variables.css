@@ -1,0 +1,28 @@
+:root {
+  /* Paleta Editorial Dark Hub — distinta a Desarrollo, Stream y Store */
+  --hub-bg: #06080f;
+  --hub-surface: #0d1220;
+  --hub-surface-hover: #131a2e;
+  --hub-border: rgba(255, 255, 255, 0.1);
+  --hub-border-strong: rgba(255, 255, 255, 0.22);
+
+  --hub-text: #f8fafc;
+  --hub-text-muted: #94a3b8;
+  --hub-gold: #fbbf24;
+  --hub-cyan: #22d3ee;
+  --hub-emerald: #34d399;
+  --hub-violet: #a78bfa;
+
+  /* Tipografía fluida */
+  --hub-font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --hub-font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  --hub-text-xs: clamp(0.75rem, 0.72rem + 0.15vw, 0.82rem);
+  --hub-text-sm: clamp(0.86rem, 0.82rem + 0.2vw, 0.95rem);
+  --hub-text-base: clamp(0.96rem, 0.9rem + 0.25vw, 1.05rem);
+  --hub-text-lg: clamp(1.2rem, 1.05rem + 0.6vw, 1.45rem);
+  --hub-text-hero: clamp(2rem, 1.4rem + 2.8vw, 3.4rem);
+
+  --hub-radius: 20px;
+  --hub-max-width: 1120px;
+}

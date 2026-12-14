@@ -1,233 +1,161 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="KSM Servicios - Centro del Ecosistema Tecnológico KSM: Desarrollo Web y Apps, Streaming HD para Radios y KSM Store.">
-    <meta name="keywords" content="KSM Servicios, KSM Desarrollo, KSM Streaming, KSM Store, desarrollo web, aplicaciones móviles, radio online">
-    <meta name="author" content="KSM Servicios">
-    <link rel="canonical" href="https://ksmservicios.com.ar/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KSM Servicios — Centro del Ecosistema Tecnológico KSM: Desarrollo Web y Apps, Streaming HD, KSM Store y MicroApps.">
+  <meta name="author" content="KSM Servicios">
+  <link rel="canonical" href="https://ksmservicios.com.ar/">
 
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://ksmservicios.com.ar/">
-    <meta property="og:title" content="KSM Servicios | Ecosistema Tecnológico">
-    <meta property="og:description" content="Accedé a todas nuestras plataformas: KSM Desarrollo, KSM Streaming HD, KSM Store y Catálogo de Muestras.">
-    <meta property="og:image" content="assets/images/og-image.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ksmservicios.com.ar/">
+  <meta property="og:title" content="KSM Servicios | Ecosistema KSM">
+  <meta property="og:description" content="Un solo punto de acceso a KSM Desarrollo, KSM Streaming HD, KSM Store y KSM MicroApps.">
+  <meta property="og:image" content="assets/images/og-image.png">
 
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:title" content="KSM Servicios | Ecosistema Tecnológico">
-    <meta property="twitter:description" content="Centro del Ecosistema Tecnológico KSM">
-    <meta property="twitter:image" content="assets/images/og-image.png">
+  <title>KSM Servicios | Ecosistema KSM</title>
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <link rel="apple-touch-icon" href="assets/images/logo.png">
 
-    <title>KSM Servicios | Centro del Ecosistema KSM</title>
-    <link rel="icon" type="image/png" href="assets/images/logo.png">
-    <link rel="apple-touch-icon" href="assets/images/logo.png">
-
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/macos.css">
-
-    <!-- Styles -->
-    <link rel="stylesheet" href="css/main.css">
-    <link rel="stylesheet" href="css/animations.css">
-    <link rel="stylesheet" href="css/responsive.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="variables.css">
+  <link rel="stylesheet" href="css/hub.css">
 </head>
 <body>
-    <!-- Header -->
-    <header class="ksm-header">
-        <div class="container">
-            <a href="#inicio" class="logo">
-                <img src="assets/images/ksm-icon-header.png" alt="KSM Servicios" class="logo-img">
-                <span class="logo-text">KSM Servicios</span>
-            </a>
-            <nav class="nav-menu" id="navMenu">
-                <a href="#inicio" class="nav-link active">Inicio</a>
-                <a href="#ecosistema" class="nav-link">Ecosistema</a>
-                <a href="#contacto" class="nav-link">Contacto</a>
-            </nav>
-            <a href="#ecosistema" class="cta-button">Explorar Ecosistema</a>
-            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
-    </header>
+  <header class="hub-header">
+    <div class="hub-container hub-header__inner">
+      <a href="#inicio" class="hub-brand">
+        <img src="assets/images/logo.png" alt="KSM Servicios" class="hub-brand__logo">
+        <span>KSM Servicios</span>
+      </a>
+      <nav class="hub-nav" aria-label="Navegación principal">
+        <a href="#ecosistema" class="hub-nav__link">Plataformas</a>
+        <a href="#contacto" class="hub-nav__link">Contacto</a>
+      </nav>
+      <a
+        href="https://wa.me/5491166508379?text=Hola%20KSM%20Servicios!%20Quiero%20hacer%20una%20consulta."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="hub-header__cta"
+      >
+        💬 WhatsApp Directo
+      </a>
+    </div>
+  </header>
 
-    <!-- Hero Section -->
-    <section class="hero" id="inicio">
-        <video autoplay muted loop playsinline class="hero-video">
-            <source src="assets/videos/kosmosini.mp4" type="video/mp4">
-        </video>
-        <div id="particles-js"></div>
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-            <img src="assets/images/ksm-icon.png" class="hero-logo fade-in" alt="KSM Servicios" width="900" height="296">
-            <h1 class="hero-title fade-in-up">Ecosistema KSM</h1>
-            <p class="hero-subtitle fade-in-up">El centro de todas nuestras plataformas: Desarrollo Web &amp; Apps, Streaming HD para Radios y KSM Store</p>
-            <div class="hero-buttons fade-in-up">
-                <button class="btn-primary" onclick="scrollToSection('ecosistema')">
-                    Explorar Plataformas
-                </button>
-                <a href="https://wa.me/5491166508379?text=Hola!%20Quiero%20hacer%20una%20consulta" class="btn-secondary" target="_blank" rel="noopener">
-                    WhatsApp Directo
-                </a>
-            </div>
-            <div class="hero-stats fade-in-up">
-                <div class="stat">
-                    <span class="stat-number">4</span>
-                    <span class="stat-label">Plataformas</span>
-                </div>
-                <div class="stat">
-                    <span class="stat-number">20+</span>
-                    <span class="stat-label">Proyectos</span>
-                </div>
-                <div class="stat">
-                    <span class="stat-number">24/7</span>
-                    <span class="stat-label">Asistente</span>
-                </div>
-            </div>
-        </div>
-        <div class="scroll-indicator">
-            <span>Scroll</span>
-            <div class="scroll-arrow"></div>
-        </div>
+  <main id="inicio">
+    <section class="hub-hero">
+      <div class="hub-container">
+        <span class="hub-hero__pill">Grupo KSM · Rosario del Tala, Argentina</span>
+        <h1 class="hub-hero__title">
+          Todo el <span class="hub-hero__title-accent">Ecosistema KSM</span> en un solo lugar
+        </h1>
+        <p class="hub-hero__subtitle">
+          Elegí la plataforma que necesitás: desarrollo web y sistemas a medida, servidores de streaming para radios, tienda de apps Android o micro-aplicaciones web.
+        </p>
+      </div>
     </section>
 
-    <!-- Ecosystem Section (Parent Hub: Desarrollo + Stream + Store + Catalogo) -->
-    <section class="ecosystem" id="ecosistema">
-        <div class="container">
-            <h2 class="section-title">Ecosistema KSM</h2>
-            <p class="section-subtitle">Elegí la plataforma que necesitás y accedé directo</p>
-
-            <div class="ecosystem__grid">
-                <article class="ecosystem__card ecosystem__card--dev">
-                    <span class="ecosystem__badge">🚀 Desarrollo &amp; Sistemas</span>
-                    <h3 class="ecosystem__title">KSM Desarrollo</h3>
-                    <p class="ecosystem__desc">
-                        Páginas web, apps Android a medida, sistemas de gestión (ERP, Restobares, Logística), promociones y portfolio completo.
-                    </p>
-                    <a href="https://desarrollo.ksmservicios.com.ar/" target="_blank" rel="noopener" class="ecosystem__link">
-                        Ir a KSM Desarrollo →
-                    </a>
-                </article>
-
-                <article class="ecosystem__card ecosystem__card--stream">
-                    <span class="ecosystem__badge">📻 Streaming &amp; Radio</span>
-                    <h3 class="ecosystem__title">KSM Streaming HD</h3>
-                    <p class="ecosystem__desc">
-                        Servidores de radio online con SonicPanel / Icecast, AutoDJ 24/7, reproductor avanzado y Plan Básico con 1er mes gratis.
-                    </p>
-                    <a href="https://stream.ksmservicios.com.ar/" target="_blank" rel="noopener" class="ecosystem__link">
-                        Ir a KSM Streaming →
-                    </a>
-                </article>
-
-                <article class="ecosystem__card ecosystem__card--store">
-                    <span class="ecosystem__badge">📱 KSM Labs · Apps</span>
-                    <h3 class="ecosystem__title">KSM Store</h3>
-                    <p class="ecosystem__desc">
-                        Tienda oficial de apps Android (.apk) y Web PWA: RadioCelKSM, RadioBOSS Remote, SoundBoard, KSM TV Live, Handie y utilidades.
-                    </p>
-                    <a href="https://store.ksmservicios.com.ar/" target="_blank" rel="noopener" class="ecosystem__link">
-                        Explorar KSM Store →
-                    </a>
-                </article>
-
-                <article class="ecosystem__card ecosystem__card--catalog">
-                    <span class="ecosystem__badge">⚡ MicroApps</span>
-                    <h3 class="ecosystem__title">KSM MicroApps</h3>
-                    <p class="ecosystem__desc">
-                        Soluciones web rápidas, herramientas puntuales y micro-aplicaciones listas para usar al instante desde cualquier navegador.
-                    </p>
-                    <a href="https://microapps.ksmservicios.com.ar/" target="_blank" rel="noopener" class="ecosystem__link">
-                        Ir a KSM MicroApps →
-                    </a>
-                </article>
+    <section class="hub-bento" id="ecosistema" aria-label="Plataformas del Ecosistema KSM">
+      <div class="hub-container hub-bento__grid">
+        <a href="https://desarrollo.ksmservicios.com.ar/" target="_blank" rel="noopener noreferrer" class="hub-card hub-card--wide">
+          <div>
+            <div class="hub-card__top">
+              <span class="hub-card__tag hub-card__tag--cyan">🚀 Desarrollo &amp; Catálogo</span>
+              <span class="hub-card__arrow" aria-hidden="true">↗</span>
             </div>
-        </div>
+            <h2 class="hub-card__title">KSM Desarrollo</h2>
+            <p class="hub-card__desc">
+              Páginas web desde $50.000, apps Android a medida desde $50.000, sistemas de gestión (ERP, Restobares, Logística), promociones y Catálogo de Muestras.
+            </p>
+          </div>
+          <div class="hub-card__meta">
+            <span class="hub-card__chip">Sitios Web</span>
+            <span class="hub-card__chip">Apps Android</span>
+            <span class="hub-card__chip">Catálogo de Muestras</span>
+          </div>
+        </a>
+
+        <a href="https://stream.ksmservicios.com.ar/" target="_blank" rel="noopener noreferrer" class="hub-card hub-card--tall">
+          <div>
+            <div class="hub-card__top">
+              <span class="hub-card__tag hub-card__tag--gold">📻 Streaming HD</span>
+              <span class="hub-card__arrow" aria-hidden="true">↗</span>
+            </div>
+            <h2 class="hub-card__title">KSM Streaming HD</h2>
+            <p class="hub-card__desc">
+              Servidores de radio online con SonicPanel / Icecast, AutoDJ 24/7, Plan Básico (1er mes gratis) y RadioCelKSM.
+            </p>
+          </div>
+          <div class="hub-card__meta">
+            <span class="hub-card__chip">Básico $10.000</span>
+            <span class="hub-card__chip">Pro $15.000</span>
+            <span class="hub-card__chip">Anual $100.000</span>
+          </div>
+        </a>
+
+        <a href="https://store.ksmservicios.com.ar/" target="_blank" rel="noopener noreferrer" class="hub-card">
+          <div>
+            <div class="hub-card__top">
+              <span class="hub-card__tag hub-card__tag--emerald">📱 KSM Labs</span>
+              <span class="hub-card__arrow" aria-hidden="true">↗</span>
+            </div>
+            <h2 class="hub-card__title">KSM Store</h2>
+            <p class="hub-card__desc">
+              Tienda oficial de aplicaciones Android (.apk) y Web PWA: RadioCelKSM, RadioBOSS Remote, SoundBoard, KSM TV Live, Handie y utilidades.
+            </p>
+          </div>
+          <div class="hub-card__meta">
+            <span class="hub-card__chip">Android .apk</span>
+            <span class="hub-card__chip">Web PWA</span>
+          </div>
+        </a>
+
+        <a href="https://microapps.ksmservicios.com.ar/" target="_blank" rel="noopener noreferrer" class="hub-card">
+          <div>
+            <div class="hub-card__top">
+              <span class="hub-card__tag hub-card__tag--violet">⚡ Herramientas</span>
+              <span class="hub-card__arrow" aria-hidden="true">↗</span>
+            </div>
+            <h2 class="hub-card__title">KSM MicroApps</h2>
+            <p class="hub-card__desc">
+              Soluciones web rápidas, utilidades puntuales y micro-aplicaciones listas para usar al instante desde cualquier navegador.
+            </p>
+          </div>
+          <div class="hub-card__meta">
+            <span class="hub-card__chip">Acceso Instantáneo</span>
+            <span class="hub-card__chip">100% Web</span>
+          </div>
+        </a>
+      </div>
     </section>
 
-    <!-- Contact Section -->
-    <section class="contact" id="contacto">
-        <div class="container">
-            <h2 class="section-title">Contáctanos</h2>
-            <p class="section-subtitle">Estamos listos para hacer realidad tu proyecto</p>
-
-            <div class="contact-grid">
-                <div class="contact-info">
-                    <h3>Información de Contacto</h3>
-                    <div class="contact-item">
-                        <span class="contact-icon">📧</span>
-                        <div>
-                            <strong>Email</strong>
-                            <p>ksmserviciosoliciones@gmail.com</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <span class="contact-icon">📱</span>
-                        <div>
-                            <strong>Teléfono</strong>
-                            <p>+54 9 11 6650-8379</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <span class="contact-icon">📍</span>
-                        <div>
-                            <strong>Ubicación</strong>
-                            <p>Rosario del Tala, Entre Rios, Argentina</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="contact-action">
-                    <a href="https://wa.me/5491166508379?text=Hola!%20Quiero%20hacer%20una%20consulta" class="btn-primary whatsapp-btn" target="_blank" rel="noopener">
-                        <span aria-hidden="true">💬</span> Contactar por WhatsApp
-                    </a>
-                </div>
-            </div>
+    <section class="hub-contact" id="contacto" aria-label="Contacto directo">
+      <div class="hub-container hub-contact__grid">
+        <a href="mailto:ksmserviciosoliciones@gmail.com" class="hub-contact__item">
+          <span class="hub-contact__label">📧 Email</span>
+          <span class="hub-contact__value">ksmserviciosoliciones@gmail.com</span>
+        </a>
+        <a href="https://wa.me/5491166508379?text=Hola%20KSM%20Servicios!" target="_blank" rel="noopener noreferrer" class="hub-contact__item">
+          <span class="hub-contact__label">💬 WhatsApp (07:30 a 18:30 hs)</span>
+          <span class="hub-contact__value">+54 9 11 6650-8379</span>
+        </a>
+        <div class="hub-contact__item">
+          <span class="hub-contact__label">📍 Ubicación</span>
+          <span class="hub-contact__value">Rosario del Tala, Entre Ríos, Argentina</span>
         </div>
+      </div>
     </section>
+  </main>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <img src="assets/images/ksm-icon-header.png" alt="KSM Servicios" class="footer-logo">
-                    <p>Centro del Ecosistema KSM</p>
-                </div>
-                <div class="footer-section">
-                    <h4>Plataformas</h4>
-                    <ul>
-                        <li><a href="https://desarrollo.ksmservicios.com.ar/" target="_blank" rel="noopener">KSM Desarrollo</a></li>
-                        <li><a href="https://stream.ksmservicios.com.ar/" target="_blank" rel="noopener">KSM Streaming HD</a></li>
-                        <li><a href="https://store.ksmservicios.com.ar/" target="_blank" rel="noopener">KSM Store</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Empresa</h4>
-                    <ul>
-                        <li><a href="#ecosistema">Ecosistema</a></li>
-                        <li><a href="https://microapps.ksmservicios.com.ar/" target="_blank" rel="noopener">KSM MicroApps</a></li>
-                        <li><a href="#contacto">Contacto</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 KSM Servicios. Todos los derechos reservados.</p>
-            </div>
-        </div>
-    </footer>
+  <footer class="hub-footer">
+    <div class="hub-container">
+      &copy; 2026 KSM Servicios · Ecosistema Tecnológico
+    </div>
+  </footer>
 
-    <!-- Scripts -->
-    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-    <script src="js/particles-config.js"></script>
-    <script src="js/main.js"></script>
-    <script src="https://bot-ksm.vercel.app/widget.js" defer></script>
+  <script src="https://bot-ksm.vercel.app/widget.js" defer></script>
 </body>
 </html>
